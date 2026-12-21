@@ -1,0 +1,28 @@
+name: Task
+description: Define a technical or operational task.
+type: Task
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the work to be performed and its purpose.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected outcome
+      description: Describe what should be achieved upon completion.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Include relevant dependencies, references or supporting information. Remove sensitive information before sharing.
+    validations:
+      required: false

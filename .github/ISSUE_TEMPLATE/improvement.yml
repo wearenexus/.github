@@ -1,0 +1,37 @@
+name: Improvement
+description: Suggest an improvement to existing functionality or behavior.
+type: Improvement
+labels: ["enhancement"]
+
+body:
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current behavior
+      description: Describe the existing functionality and its limitations.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-improvement
+    attributes:
+      label: Proposed improvement
+      description: Describe what should be improved and how.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected outcome
+      description: Describe the expected benefits of the improvement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Include relevant references, examples or supporting information. Remove sensitive information before sharing.
+    validations:
+      required: false

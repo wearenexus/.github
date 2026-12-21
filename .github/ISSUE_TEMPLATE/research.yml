@@ -1,0 +1,36 @@
+name: Research
+description: Propose a research initiative or technical investigation.
+type: Research
+
+body:
+  - type: textarea
+    id: research-question
+    attributes:
+      label: Research question
+      description: Describe the question, hypothesis or problem to investigate.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: Describe what the research aims to establish or understand.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-approach
+    attributes:
+      label: Proposed approach
+      description: Describe potential methods, experiments or evaluation criteria, if known.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Include relevant literature, references, datasets or supporting information. Remove sensitive information before sharing.
+    validations:
+      required: false

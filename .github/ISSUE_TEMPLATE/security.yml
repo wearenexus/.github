@@ -1,0 +1,45 @@
+name: Security
+description: Propose a security improvement or preventive security task.
+type: Security
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Responsible disclosure
+
+        Do not report security vulnerabilities, exposed credentials or sensitive security incidents through this form.
+
+        Follow the private reporting instructions in the repository's security policy.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the security improvement or preventive task.
+    validations:
+      required: true
+
+  - type: textarea
+    id: security-objective
+    attributes:
+      label: Security objective
+      description: Describe the security objective and expected benefits.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Include relevant standards, public references or non-sensitive supporting information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: disclosure-confirmation
+    attributes:
+      label: Disclosure confirmation
+      options:
+        - label: I confirm that this issue does not disclose vulnerabilities, credentials or sensitive security information.
+          required: true

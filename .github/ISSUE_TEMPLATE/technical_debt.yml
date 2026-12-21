@@ -1,0 +1,36 @@
+name: Technical Debt
+description: Identify technical debt that should be addressed.
+type: Technical Debt
+
+body:
+  - type: textarea
+    id: current-state
+    attributes:
+      label: Current state
+      description: Describe the existing technical debt and its context.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Describe the consequences of leaving this technical debt unresolved.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-resolution
+    attributes:
+      label: Proposed resolution
+      description: Describe a possible approach to resolving the technical debt, if known.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Include relevant references, dependencies or supporting information. Remove sensitive information before sharing.
+    validations:
+      required: false

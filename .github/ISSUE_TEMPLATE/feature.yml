@@ -1,0 +1,37 @@
+name: Feature Request
+description: Propose a new functionality or capability.
+type: Feature
+labels: ["feature"]
+
+body:
+  - type: textarea
+    id: problem-or-need
+    attributes:
+      label: Problem or need
+      description: Describe the problem or need this feature would address.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe the functionality you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected outcome
+      description: Describe the expected behavior or benefit of this feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Include relevant alternatives, references, mockups or supporting information. Remove sensitive information before sharing.
+    validations:
+      required: false
